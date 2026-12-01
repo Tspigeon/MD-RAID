@@ -1,0 +1,14 @@
+/.idea/
+/*.o
+/ssd
+/ex.out
+/gcCreateRequest
+/gcIntervalFile
+/raidOutfile
+/parameters_name.txt
+/parameters_value.txt
+
+# Keep the simulator's output directories in a fresh checkout.
+/result/**
+!/result/**/
+!/result/**/.gitkeep
