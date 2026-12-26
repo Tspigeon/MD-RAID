@@ -1,4 +1,4 @@
-# RAID 5 Baseline for Cuckoo
+# MD RAID for Cuckoo
 
 This repository contains the trace-driven RAID 5 baseline simulator used in the Cuckoo evaluation. It replays block I/O requests and reports read and write response times, cache statistics, and other SSD metrics.
 
